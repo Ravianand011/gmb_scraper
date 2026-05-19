@@ -1,0 +1,60 @@
+{
+  "id": "97716f3c845c207953c1cfc3c9bff2cc",
+  "url": "https://maps.app.goo.gl/tKJ1niHDT3g2ymho8",
+  "scrapedAt": "2026-05-13T11:26:24.206Z",
+  "basicInfo": {
+    "name": "Ethical Hacking Training Institute in India Cyber Security Course CCNA CEH CHFI Networking CCNP Python Programming",
+    "category": [
+      "Education center"
+    ],
+    "address": "B-19, Patparganj Industrial Area, Patparganj, Delhi, 110092",
+    "city": "Patparganj",
+    "state": "Delhi",
+    "zip": "",
+    "country": "110092",
+    "phone": "091635 46306",
+    "website": "",
+    "plusCode": "J8R6+3G Delhi",
+    "coordinates": {
+      "lat": 28.6402491,
+      "lng": 77.3113298
+    },
+    "rating": 4.8,
+    "totalReviews": 0,
+    "priceLevel": "",
+    "description": "",
+    "openNow": true,
+    "claimedStatus": false
+  },
+  "hours": {
+    "regularHours": [
+      {
+        "day": "Wednesday",
+        "periods": [
+          {
+            "open": "00:00",
+            "close": "24:00"
+          }
+        ],
+        "closed": false
+      }
+    ],
+    "holidayHours": [],
+    "moreHoursTypes": []
+  },
+  "photos": [
+    {
+      "id": "fd0f7c929c9a5621",
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGQZet5Yek2GQOI1BHNz21DIEeV6sQc6vafOjxQOD4nmljupdonmhouXMendVghKm21rDUraxB3u-WyyTMLzAGEwFwtJWR5w8X85mxh8Lf4ftcL8zlONODHor23DS9F25q57Z5iLQ=s0-k-no",
+      "category": "all"
+    }
+  ],
+  "reviews": [],
+  "services": [],
+  "products": [],
+  "events": [],
+  "posts": [],
+  "qa": [],
+  "attributes": [],
+  "courses": []
+}

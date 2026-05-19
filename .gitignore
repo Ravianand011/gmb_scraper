@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.vpn
+*.db
+photos/
+output/
+logs/
+data/
+.DS_Store
+*.log
+gmbreview.json

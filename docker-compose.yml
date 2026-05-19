@@ -1,0 +1,26 @@
+# Scraper + REST API (no Gluetun — use host OpenVPN or PROXY_LIST when needed).
+# Default host port 4000 (avoids clash with local API on 3000). Override: API_PORT=3000 in .env
+# API: http://localhost:${API_PORT:-4000}/health
+
+services:
+  scraper:
+    build: .
+    container_name: scraper
+    shm_size: "2gb"
+    ports:
+      - "${API_PORT:-4000}:${API_PORT:-4000}/tcp"
+    volumes:
+      - gmb_data:/data
+    environment:
+      DB_PATH: /data/gmb.db
+      OUTPUT_DIR: /data/output
+      PHOTOS_DIR: /data/photos
+      API_PORT: ${API_PORT:-4000}
+      # Always headless in Docker (.env HEADLESS=false is for local dev only)
+      HEADLESS: "true"
+      PROXY_LIST: ${PROXY_LIST:-}
+    command: ["server"]
+    restart: unless-stopped
+
+volumes:
+  gmb_data:

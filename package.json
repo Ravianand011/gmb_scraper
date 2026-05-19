@@ -1,0 +1,49 @@
+{
+  "name": "gmb-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Google Maps / GMB profile scraper (Playwright, Drizzle, SQLite) — run locally via npm run cli / start:api",
+  "scripts": {
+    "build": "tsc",
+    "cli": "tsx src/cli/index.ts",
+    "dev": "tsx src/cli/index.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:push": "drizzle-kit push",
+    "db:migrate": "drizzle-kit migrate",
+    "start:api": "tsx src/api/server.ts",
+    "stop:api": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/stop-api.ps1",
+    "restart:api": "npm run stop:api && npm run start:api",
+    "docker:scrape": "docker compose run --rm scraper scrape",
+    "test:e2e": "node dist/cli/index.js status"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "better-sqlite3": "^11.7.0",
+    "commander": "^12.1.0",
+    "cors": "^2.8.5",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^16.6.1",
+    "drizzle-orm": "^0.38.3",
+    "express": "^4.21.2",
+    "fs-extra": "^11.2.0",
+    "p-queue": "^8.0.1",
+    "pino": "^9.6.0",
+    "playwright": "1.60.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^22.10.5",
+    "drizzle-kit": "^0.30.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

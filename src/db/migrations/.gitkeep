@@ -1,0 +1,4 @@
+# Drizzle migrations
+
+Run `npm run db:generate` after schema changes, then `npm run db:migrate` if using migration mode.
+For the default bootstrap, `ensureTables()` in `client.ts` creates tables on first connect.

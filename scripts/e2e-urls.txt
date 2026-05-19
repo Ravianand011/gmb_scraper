@@ -1,0 +1,4 @@
+# Example Maps place URLs (replace with real cid/place links for your run)
+https://www.google.com/maps/search/restaurants+in+Seattle
+https://www.google.com/maps/place//@47.6062,-122.3321,14z
+https://www.google.com/maps?cid=0
